@@ -16,7 +16,7 @@ Turn a live webcam feed or any image into ASCII art, right in the browser. One H
 
 ## Run it locally
 
-1. Download `index.html` (or `ascii-studio.html`).
+1. Download `index.html`.
 2. Double-click it to open in a modern browser (Chrome, Edge, Firefox, Safari).
 3. Click **Start webcam** and allow camera access, or click **Upload image**.
 
